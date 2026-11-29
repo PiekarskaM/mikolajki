@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="Interaktywny Kalendarz Mikołajkowy - Odkrywaj rodzinne wspomnienia"
+  />
+
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="googlebot" content="noindex, nofollow" />
+
+  <title>🎄 Kalendarz Mikołajkowy</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:wght@400;600&family=Playfair+Display:wght@700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎄</text></svg>" />
+</head>
+<body>
+  <canvas id="confetti-canvas"></canvas>
+
+  <header>
+    <span class="snowflake" style="left: 8%; top: 22%">❄</span>
+    <span class="snowflake" style="left: 22%; top: 60%">❄</span>
+    <span class="snowflake" style="right: 10%; top: 18%">❄</span>
+    <span class="snowflake" style="right: 6%; top: 65%">❄</span>
+    <span class="snowflake" style="left: 46%; top: 12%">❄</span>
+
+    <p class="header-subtitle">Od Mamy i Taty</p>
+    <h1>Kalendarz adwentowy</h1>
+    <p class="header-names">dla Ady i Łukasza</p>
+    <p class="header-description">Każdego dnia od 30 listopada do 6 grudnia otworzy się jedno okienko ✨</p>
+  </header>
+
+  <main>
+    <div id="days-container"></div>
+    <section id="day-panel"></section>
+  </main>
+
+  <footer>
+    <p>
+      ✨ Wszystkie nasze dane są chronione kryptografią AES-256-GCM ✨
+    </p>
+    <button id="reset-btn" hidden title="Wyczyść wszystkie dane (do testowania)">
+      🔄 Reset danych
+    </button>
+  </footer>
+
+  <script src="secrets.js"></script>
+  <script src="config.js"></script>
+  <script src="crypto-utils.js"></script>
+  <script src="utils.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

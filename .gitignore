@@ -1,0 +1,7 @@
+# Do repozytorium trafia TYLKO strona (src/) i workflow publikujący.
+# Reszta (surowe zdjęcia, secrets.json, skrypt, instrukcje) zostaje lokalnie.
+/*
+!/.gitignore
+!/.github/
+!/src/
+
